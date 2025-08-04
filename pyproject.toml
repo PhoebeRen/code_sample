@@ -1,0 +1,25 @@
+[project]
+name = "code-sample"
+version = "0.1.0"
+description = "code sample"
+authors = [
+    {name = "Jiayi Ren"}
+]
+readme = "README.md"
+requires-python = "^3.10"
+dependencies = [
+    "loguru (>=0.7.3,<0.8.0)",
+    "dotenv (>=0.9.9,<0.10.0)",
+    "typer (>=0.16.0,<0.17.0)",
+    "seaborn (>=0.13.2,<0.14.0)",
+    "matplotlib (>=3.10.5,<4.0.0)",
+    "scikit-learn (>=1.7.1,<2.0.0)",
+    "lxml (>=6.0.0,<7.0.0)",
+    "yfinance (>=0.2.65,<0.3.0)",
+    "pyarrow (>=21.0.0,<22.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,185 @@
+2025-08-02 21:45:30 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-02 21:45:42 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-02 21:46:04 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-02 21:46:09 | ERROR    | code_sample.main:entrance:28 - Unknown error
+Traceback (most recent call last):
+
+  File "C:\Users\rjyph\code_sample\main.py", line 4, in <module>
+    entrance()
+    └ <function entrance at 0x0000020D3D2AB420>
+
+> File "C:\Users\rjyph\code_sample\code_sample\main.py", line 23, in entrance
+    samplecmd.app(prog_name="main").main(sys.argv[1:])
+    │         │                          │   └ ['main.py', 'self-intro', 'JiayiRen']
+    │         │                          └ <module 'sys' (built-in)>
+    │         └ <typer.main.Typer object at 0x0000020D3D2AF4D0>
+    └ <module 'code_sample.samplecmd' from 'C:\\Users\\rjyph\\code_sample\\code_sample\\samplecmd\\__init__.py'>
+
+  File "C:\Users\rjyph\AppData\Local\Programs\Python\Python311\Lib\site-packages\typer\main.py", line 341, in __call__
+    raise e
+  File "C:\Users\rjyph\AppData\Local\Programs\Python\Python311\Lib\site-packages\typer\main.py", line 324, in __call__
+    return get_command(self)(*args, **kwargs)
+           │           │      │       └ {'prog_name': 'main'}
+           │           │      └ ()
+           │           └ <typer.main.Typer object at 0x0000020D3D2AF4D0>
+           └ <function get_command at 0x0000020D3E16F060>
+  File "C:\Users\rjyph\AppData\Local\Programs\Python\Python311\Lib\site-packages\click\core.py", line 1442, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {'prog_name': 'main'}
+           │    │     └ ()
+           │    └ <function TyperGroup.main at 0x0000020D3E15B920>
+           └ <TyperGroup >
+  File "C:\Users\rjyph\AppData\Local\Programs\Python\Python311\Lib\site-packages\typer\core.py", line 757, in main
+    return _main(
+           └ <function _main at 0x0000020D3E15AA20>
+  File "C:\Users\rjyph\AppData\Local\Programs\Python\Python311\Lib\site-packages\typer\core.py", line 195, in _main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x0000020D3E1C0C10>
+         │    └ <function Group.invoke at 0x0000020D3D359D00>
+         └ <TyperGroup >
+  File "C:\Users\rjyph\AppData\Local\Programs\Python\Python311\Lib\site-packages\click\core.py", line 1830, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+           │               │       │       │      └ <click.core.Context object at 0x0000020D3E182950>
+           │               │       │       └ <function Command.invoke at 0x0000020D3D358AE0>
+           │               │       └ <TyperCommand self-intro>
+           │               └ <click.core.Context object at 0x0000020D3E182950>
+           └ <function Group.invoke.<locals>._process_result at 0x0000020D3E1BD260>
+  File "C:\Users\rjyph\AppData\Local\Programs\Python\Python311\Lib\site-packages\click\core.py", line 1226, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'name': 'JiayiRen'}
+           │   │      │    │           └ <click.core.Context object at 0x0000020D3E182950>
+           │   │      │    └ <function self_intro at 0x0000020D3E1BD080>
+           │   │      └ <TyperCommand self-intro>
+           │   └ <function Context.invoke at 0x0000020D3D353CE0>
+           └ <click.core.Context object at 0x0000020D3E182950>
+  File "C:\Users\rjyph\AppData\Local\Programs\Python\Python311\Lib\site-packages\click\core.py", line 794, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'name': 'JiayiRen'}
+           │         └ ()
+           └ <function self_intro at 0x0000020D3E1BD080>
+  File "C:\Users\rjyph\AppData\Local\Programs\Python\Python311\Lib\site-packages\typer\main.py", line 699, in wrapper
+    return callback(**use_params)
+           │          └ {'name': 'JiayiRen'}
+           └ <function self_intro at 0x0000020D3D2AB560>
+
+  File "C:\Users\rjyph\code_sample\code_sample\samplecmd\root.py", line 11, in self_intro
+    print(f"Hello, my names is: {username}")
+
+NameError: name 'username' is not defined
+2025-08-02 21:46:26 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-03 20:26:13 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:36 - Starting data refresh...
+2025-08-03 20:26:13 | INFO     | code_sample.trading_strategy.datapull:_get_sp500_tickers:39 - Fetching S&P 500 ticker list...
+2025-08-03 20:26:14 | INFO     | code_sample.trading_strategy.datapull:__init__:33 - Initialized DataPull for 503 tickers.
+2025-08-03 20:26:14 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:61 - No existing data file found.
+2025-08-03 20:26:14 | INFO     | code_sample.trading_strategy.datapull:update_data:174 - No historical data, pulling all from 2020-01-01...
+2025-08-03 20:26:14 | INFO     | code_sample.trading_strategy.datapull:pull_data:70 - Downloading data from 2020-01-01 to latest...
+2025-08-03 20:26:14 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 1: MMM to ADP
+2025-08-03 20:26:17 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 2: AZO to CVX
+2025-08-03 20:26:18 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 3: CMG to DLTR
+2025-08-03 20:26:19 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 4: D to F
+2025-08-03 20:26:20 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 5: FTNT to INTC
+2025-08-03 20:26:21 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 6: ICE to MAR
+2025-08-03 20:26:22 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 7: MMC to ORLY
+2025-08-03 20:26:24 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 8: OXY to ROK
+2025-08-03 20:26:25 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 9: ROL to TDG
+2025-08-03 20:26:26 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 10: TRV to YUM
+2025-08-03 20:26:27 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 11: ZBRA to ZTS
+2025-08-03 20:26:28 | INFO     | code_sample.trading_strategy.datapull:pull_data:107 - Downloaded 1403 rows and 1007 columns of data.
+2025-08-03 20:26:29 | INFO     | code_sample.trading_strategy.datapull:update_data:178 - Saved full dataset to sp500_data.feather and latest pull to sp500_latest.csv.
+2025-08-03 20:26:29 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:42 - Data refresh complete.
+2025-08-03 20:26:29 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:46 - Running strategies for tickers: ['AAPL', 'MSFT', 'GOOGL']
+2025-08-03 20:26:29 | INFO     | code_sample.trading_strategy.strategies:__init__:19 - Initialized Strategies class with data containing 1403 rows.
+2025-08-03 20:26:29 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:159 - Running 'rf_classifier' strategy for 3 tickers: ['AAPL', 'MSFT', 'GOOGL']
+2025-08-03 20:26:29 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:161 - Passing these extra keyword arguments to strategy 'rf_classifier': {'test_size': 0.2, 'grid_search': True, 'n_splits': 5}
+2025-08-03 20:26:29 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [AAPL] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:26:29 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [AAPL] Train size: 988, Test size: 248
+2025-08-03 20:26:29 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [AAPL] Starting GridSearchCV with time series split...
+2025-08-03 20:26:42 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [AAPL] Best random forest classifier params: {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 48.54%
+2025-08-03 20:26:42 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [AAPL] Out-of-sample backtest accuracy: 52.02%
+2025-08-03 20:26:42 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [AAPL] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:26:42 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [MSFT] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:26:42 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [MSFT] Train size: 988, Test size: 248
+2025-08-03 20:26:42 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [MSFT] Starting GridSearchCV with time series split...
+2025-08-03 20:26:55 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [MSFT] Best random forest classifier params: {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 50.98%
+2025-08-03 20:26:55 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [MSFT] Out-of-sample backtest accuracy: 45.97%
+2025-08-03 20:26:55 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [MSFT] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:26:55 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [GOOGL] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:26:55 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [GOOGL] Train size: 988, Test size: 248
+2025-08-03 20:26:55 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [GOOGL] Starting GridSearchCV with time series split...
+2025-08-03 20:27:08 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [GOOGL] Best random forest classifier params: {'max_depth': 10, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 49.88%
+2025-08-03 20:27:08 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [GOOGL] Out-of-sample backtest accuracy: 53.63%
+2025-08-03 20:27:08 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [GOOGL] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:27:08 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:184 - Completed strategies for all requested tickers.
+2025-08-03 20:29:54 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:36 - Starting data refresh...
+2025-08-03 20:29:54 | INFO     | code_sample.trading_strategy.datapull:_get_sp500_tickers:39 - Fetching S&P 500 ticker list...
+2025-08-03 20:29:54 | INFO     | code_sample.trading_strategy.datapull:__init__:33 - Initialized DataPull for 503 tickers.
+2025-08-03 20:29:54 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:61 - No existing data file found.
+2025-08-03 20:29:54 | INFO     | code_sample.trading_strategy.datapull:update_data:174 - No historical data, pulling all from 2020-01-01...
+2025-08-03 20:29:54 | INFO     | code_sample.trading_strategy.datapull:pull_data:70 - Downloading data from 2020-01-01 to latest...
+2025-08-03 20:29:54 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 1: MMM to ADP
+2025-08-03 20:29:55 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 2: AZO to CVX
+2025-08-03 20:29:57 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 3: CMG to DLTR
+2025-08-03 20:29:58 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 4: D to F
+2025-08-03 20:29:59 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 5: FTNT to INTC
+2025-08-03 20:30:00 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 6: ICE to MAR
+2025-08-03 20:30:02 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 7: MMC to ORLY
+2025-08-03 20:30:03 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 8: OXY to ROK
+2025-08-03 20:30:04 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 9: ROL to TDG
+2025-08-03 20:30:05 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 10: TRV to YUM
+2025-08-03 20:30:07 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 11: ZBRA to ZTS
+2025-08-03 20:30:07 | INFO     | code_sample.trading_strategy.datapull:pull_data:107 - Downloaded 1403 rows and 1007 columns of data.
+2025-08-03 20:30:08 | INFO     | code_sample.trading_strategy.datapull:update_data:178 - Saved full dataset to code_sample/trading_strategy/sp500_data.feather and latest pull to code_sample/trading_strategy/sp500_latest.csv.
+2025-08-03 20:30:08 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:42 - Data refresh complete.
+2025-08-03 20:30:08 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:46 - Running strategies for tickers: ['AAPL', 'MSFT', 'GOOGL']
+2025-08-03 20:30:08 | INFO     | code_sample.trading_strategy.strategies:__init__:19 - Initialized Strategies class with data containing 1403 rows.
+2025-08-03 20:30:08 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:159 - Running 'rf_classifier' strategy for 3 tickers: ['AAPL', 'MSFT', 'GOOGL']
+2025-08-03 20:30:08 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:161 - Passing these extra keyword arguments to strategy 'rf_classifier': {'test_size': 0.2, 'grid_search': True, 'n_splits': 5}
+2025-08-03 20:30:08 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [AAPL] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:30:08 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [AAPL] Train size: 988, Test size: 248
+2025-08-03 20:30:08 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [AAPL] Starting GridSearchCV with time series split...
+2025-08-03 20:30:21 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [AAPL] Best random forest classifier params: {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 48.54%
+2025-08-03 20:30:21 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [AAPL] Out-of-sample backtest accuracy: 52.02%
+2025-08-03 20:30:21 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [AAPL] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:30:21 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [MSFT] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:30:21 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [MSFT] Train size: 988, Test size: 248
+2025-08-03 20:30:21 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [MSFT] Starting GridSearchCV with time series split...
+2025-08-03 20:30:33 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [MSFT] Best random forest classifier params: {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 50.85%
+2025-08-03 20:30:33 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [MSFT] Out-of-sample backtest accuracy: 45.97%
+2025-08-03 20:30:33 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [MSFT] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:30:33 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [GOOGL] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:30:33 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [GOOGL] Train size: 988, Test size: 248
+2025-08-03 20:30:33 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [GOOGL] Starting GridSearchCV with time series split...
+2025-08-03 20:30:46 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [GOOGL] Best random forest classifier params: {'max_depth': 10, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 49.88%
+2025-08-03 20:30:46 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [GOOGL] Out-of-sample backtest accuracy: 53.63%
+2025-08-03 20:30:46 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [GOOGL] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:30:46 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:184 - Completed strategies for all requested tickers.
+2025-08-03 20:30:59 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:36 - Starting data refresh...
+2025-08-03 20:30:59 | INFO     | code_sample.trading_strategy.datapull:_get_sp500_tickers:39 - Fetching S&P 500 ticker list...
+2025-08-03 20:31:00 | INFO     | code_sample.trading_strategy.datapull:__init__:33 - Initialized DataPull for 503 tickers.
+2025-08-03 20:31:00 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:52 - Loading existing data from code_sample/trading_strategy/sp500_data.feather...
+2025-08-03 20:31:00 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:56 - Latest date in historical data: 2025-08-01
+2025-08-03 20:31:00 | INFO     | code_sample.trading_strategy.datapull:update_data:184 - Data is already up to date. No new data to pull.
+2025-08-03 20:31:00 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:42 - Data refresh complete.
+2025-08-03 20:31:00 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:46 - Running strategies for tickers: ['AAPL', 'MSFT', 'GOOGL']
+2025-08-03 20:31:00 | INFO     | code_sample.trading_strategy.strategies:__init__:19 - Initialized Strategies class with data containing 1403 rows.
+2025-08-03 20:31:00 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:159 - Running 'rf_classifier' strategy for 3 tickers: ['AAPL', 'MSFT', 'GOOGL']
+2025-08-03 20:31:00 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:161 - Passing these extra keyword arguments to strategy 'rf_classifier': {'test_size': 0.2, 'grid_search': True, 'n_splits': 5}
+2025-08-03 20:31:00 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [AAPL] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:31:00 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [AAPL] Train size: 988, Test size: 248
+2025-08-03 20:31:00 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [AAPL] Starting GridSearchCV with time series split...
+2025-08-03 20:31:13 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [AAPL] Best random forest classifier params: {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 48.54%
+2025-08-03 20:31:13 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [AAPL] Out-of-sample backtest accuracy: 52.02%
+2025-08-03 20:31:13 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [AAPL] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:31:13 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [MSFT] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:31:13 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [MSFT] Train size: 988, Test size: 248
+2025-08-03 20:31:13 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [MSFT] Starting GridSearchCV with time series split...
+2025-08-03 20:31:29 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [MSFT] Best random forest classifier params: {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 50.85%
+2025-08-03 20:31:29 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [MSFT] Out-of-sample backtest accuracy: 45.97%
+2025-08-03 20:31:29 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [MSFT] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:31:29 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [GOOGL] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:31:29 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [GOOGL] Train size: 988, Test size: 248
+2025-08-03 20:31:29 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [GOOGL] Starting GridSearchCV with time series split...
+2025-08-03 20:31:42 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [GOOGL] Best random forest classifier params: {'max_depth': 10, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 49.88%
+2025-08-03 20:31:42 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [GOOGL] Out-of-sample backtest accuracy: 53.63%
+2025-08-03 20:31:42 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [GOOGL] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:31:42 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:184 - Completed strategies for all requested tickers.

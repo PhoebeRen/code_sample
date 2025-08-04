@@ -1,0 +1,24 @@
+# Python bytecode/cache
+__pycache__/
+*.pyc
+
+# Poetry virtualenv (if local)
+.venv/
+
+# Data files
+*.feather
+*.csv
+
+# Jupyter/IPython
+.ipynb_checkpoints/
+
+# Environment files and secrets
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code and PyCharm settings (optional, if you use these)
+.vscode/
+.idea/
