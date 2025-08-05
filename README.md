@@ -14,14 +14,14 @@ A Python CLI tool for downloading, refreshing, and running trading strategies on
 
 #Installation
 
-1. Clone the repository
+1. Clone the repository:
     git clone https://github.com/PhoebeRen/code_sample.git
     cd code_sample
 
-2. Install Poetry, if not already installed
+2. Install Poetry, if not already installed:
     pip install poetry
 
-3. Install all dependencies
+3. Install all dependencies:
     poetry install
 
 ---
