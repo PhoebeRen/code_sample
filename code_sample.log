@@ -183,3 +183,864 @@ NameError: name 'username' is not defined
 2025-08-03 20:31:42 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [GOOGL] Out-of-sample backtest accuracy: 53.63%
 2025-08-03 20:31:42 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [GOOGL] Prediction for next business day (after 2025-08-01): DOWN
 2025-08-03 20:31:42 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:184 - Completed strategies for all requested tickers.
+2025-08-03 20:56:14 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:36 - Starting data refresh...
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.datapull:_get_sp500_tickers:39 - Fetching S&P 500 ticker list...
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.datapull:__init__:33 - Initialized DataPull for 503 tickers.
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:52 - Loading existing data from code_sample/trading_strategy/sp500_data.feather...
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:56 - Latest date in historical data: 2025-08-01
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.datapull:update_data:184 - Data is already up to date. No new data to pull.
+2025-08-03 20:56:14 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:42 - Data refresh complete.
+2025-08-03 20:56:14 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:46 - Running strategies for tickers: ['AAPL', 'MSFT', 'GOOGL']
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.strategies:__init__:19 - Initialized Strategies class with data containing 1403 rows.
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:159 - Running 'rf_classifier' strategy for 3 tickers: ['AAPL', 'MSFT', 'GOOGL']
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:161 - Passing these extra keyword arguments to strategy 'rf_classifier': {'test_size': 0.2, 'grid_search': True, 'n_splits': 5}
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [AAPL] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [AAPL] Train size: 988, Test size: 248
+2025-08-03 20:56:14 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [AAPL] Starting GridSearchCV with time series split...
+2025-08-03 20:56:27 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [AAPL] Best random forest classifier params: {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 48.54%
+2025-08-03 20:56:27 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [AAPL] Out-of-sample backtest accuracy: 52.02%
+2025-08-03 20:56:27 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [AAPL] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:56:27 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [MSFT] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:56:27 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [MSFT] Train size: 988, Test size: 248
+2025-08-03 20:56:27 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [MSFT] Starting GridSearchCV with time series split...
+2025-08-03 20:56:40 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [MSFT] Best random forest classifier params: {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 50.85%
+2025-08-03 20:56:40 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [MSFT] Out-of-sample backtest accuracy: 45.97%
+2025-08-03 20:56:40 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [MSFT] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:56:40 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [GOOGL] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 20:56:40 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [GOOGL] Train size: 988, Test size: 248
+2025-08-03 20:56:40 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [GOOGL] Starting GridSearchCV with time series split...
+2025-08-03 20:56:53 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [GOOGL] Best random forest classifier params: {'max_depth': 10, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 49.88%
+2025-08-03 20:56:53 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [GOOGL] Out-of-sample backtest accuracy: 53.63%
+2025-08-03 20:56:53 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [GOOGL] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 20:56:53 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:184 - Completed strategies for all requested tickers.
+2025-08-03 21:08:07 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:36 - Starting data refresh...
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.datapull:_get_sp500_tickers:39 - Fetching S&P 500 ticker list...
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.datapull:__init__:33 - Initialized DataPull for 503 tickers.
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:52 - Loading existing data from code_sample/trading_strategy/sp500_data.feather...
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:56 - Latest date in historical data: 2025-08-01
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.datapull:update_data:184 - Data is already up to date. No new data to pull.
+2025-08-03 21:08:07 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:42 - Data refresh complete.
+2025-08-03 21:08:07 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:46 - Running strategies for tickers: ['AAPL', 'MSFT']
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.strategies:__init__:19 - Initialized Strategies class with data containing 1403 rows.
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:159 - Running 'rf_classifier' strategy for 2 tickers: ['AAPL', 'MSFT']
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:161 - Passing these extra keyword arguments to strategy 'rf_classifier': {'test_size': 0.2, 'grid_search': True, 'n_splits': 5}
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [AAPL] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [AAPL] Train size: 988, Test size: 248
+2025-08-03 21:08:07 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [AAPL] Starting GridSearchCV with time series split...
+2025-08-03 21:08:20 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [AAPL] Best random forest classifier params: {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 48.54%
+2025-08-03 21:08:20 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [AAPL] Out-of-sample backtest accuracy: 52.02%
+2025-08-03 21:08:20 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [AAPL] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 21:08:20 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [MSFT] Loaded and filtered to last 5 years (2020-08-01 to 2025-08-01), 1256 rows.
+2025-08-03 21:08:20 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [MSFT] Train size: 988, Test size: 248
+2025-08-03 21:08:20 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [MSFT] Starting GridSearchCV with time series split...
+2025-08-03 21:08:33 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [MSFT] Best random forest classifier params: {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 50.85%
+2025-08-03 21:08:33 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [MSFT] Out-of-sample backtest accuracy: 45.97%
+2025-08-03 21:08:33 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [MSFT] Prediction for next business day (after 2025-08-01): DOWN
+2025-08-03 21:08:33 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:184 - Completed strategies for all requested tickers.
+2025-08-04 20:22:59 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-04 20:23:20 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-04 20:23:36 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:36 - Starting data refresh...
+2025-08-04 20:23:36 | INFO     | code_sample.trading_strategy.datapull:_get_sp500_tickers:39 - Fetching S&P 500 ticker list...
+2025-08-04 20:23:36 | INFO     | code_sample.trading_strategy.datapull:__init__:33 - Initialized DataPull for 503 tickers.
+2025-08-04 20:23:36 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:52 - Loading existing data from code_sample/trading_strategy/sp500_data.feather...
+2025-08-04 20:23:36 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:56 - Latest date in historical data: 2025-08-01
+2025-08-04 20:23:36 | INFO     | code_sample.trading_strategy.datapull:check_corporate_action:120 - Checking for splits/dividends since 2025-08-01...
+2025-08-04 20:23:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for MMM: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AOS: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:40 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ABT: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:40 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ABBV: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:40 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ACN: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:40 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ADBE: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AMD: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AES: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AFL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for A: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:42 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for APD: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:42 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ALB: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:43 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ARE: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:43 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ALLE: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:43 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for LNT: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:44 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ALL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:44 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for GOOGL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:44 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for GOOG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:44 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for MO: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AMZN: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AMCR: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AEE: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AEP: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AXP: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AIG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AMT: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AWK: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AMP: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AME: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AMGN: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for APH: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ADI: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AON: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for APA: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for APO: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AAPL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AMAT: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for APTV: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ACGL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ADM: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ANET: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AJG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AIZ: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for T: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ATO: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ADSK: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ADP: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AZO: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AVB: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AVY: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AXON: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BKR: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BALL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BAC: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BAX: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BDX: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BRK-B: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BBY: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for TECH: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BIIB: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BLK: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BX: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:57 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BK: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:57 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BA: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BKNG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BSX: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BMY: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for AVGO: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BR: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BRO: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:23:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BF-B: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for BXP: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CHRW: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CDNS: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CPT: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CPB: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for COF: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:02 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CAH: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:02 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for KMX: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:02 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CCL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:02 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CARR: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:03 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CAT: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:03 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CBOE: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:03 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CBRE: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:03 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CDW: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for COR: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CNC: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CNP: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:05 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CF: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:05 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for SCHW: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:06 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CVX: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:06 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CMG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:06 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CB: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:06 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CHD: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:07 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CI: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:07 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CINF: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:07 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CTAS: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:08 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CSCO: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:08 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for C: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:08 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CFG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:08 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CLX: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:09 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CME: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:09 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CMS: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:10 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for KO: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:10 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CTSH: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:10 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:11 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CMCSA: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:11 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CAG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:11 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for COP: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:12 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ED: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:12 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for STZ: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:12 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CEG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:13 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for COO: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:13 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CPRT: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:13 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for GLW: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:13 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CTVA: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CSGP: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for COST: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CTRA: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CCI: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:15 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CSX: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:15 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CMI: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:15 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for CVS: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:16 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DHR: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:16 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DRI: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:16 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DVA: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:17 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DECK: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:17 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DE: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:17 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DELL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:17 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DAL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DVN: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DXCM: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for FANG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DLR: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DG: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DLTR: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for D: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DPZ: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:20 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DOV: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:20 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DOW: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:20 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DHI: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:21 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DTE: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:21 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DUK: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:22 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for DD: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:23 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for EMN: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:25 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ETN: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:25 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for EBAY: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:25 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for ECL: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:26 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for EIX: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:26 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for EW: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:26 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:132 - Error checking actions for EA: Invalid comparison between dtype=datetime64[ns, America/New_York] and Timestamp
+2025-08-04 20:24:26 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-04 20:28:43 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:36 - Starting data refresh...
+2025-08-04 20:28:43 | INFO     | code_sample.trading_strategy.datapull:_get_sp500_tickers:39 - Fetching S&P 500 ticker list...
+2025-08-04 20:28:44 | INFO     | code_sample.trading_strategy.datapull:__init__:33 - Initialized DataPull for 503 tickers.
+2025-08-04 20:28:44 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:52 - Loading existing data from code_sample/trading_strategy/sp500_data.feather...
+2025-08-04 20:28:44 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:56 - Latest date in historical data: 2025-08-01
+2025-08-04 20:28:44 | INFO     | code_sample.trading_strategy.datapull:check_corporate_action:120 - Checking for splits/dividends since 2025-08-01...
+2025-08-04 20:28:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AOS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ABT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ABBV: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ACN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ADBE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AMD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AES: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AFL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for A: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for APD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ALB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ARE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ALLE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LNT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ALL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GOOGL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GOOG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AMZN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AMCR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AEE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AEP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AXP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AIG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AMT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AWK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AMP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AME: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AMGN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for APH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ADI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AON: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for APA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for APO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AAPL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AMAT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for APTV: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ACGL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ADM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ANET: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AJG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AIZ: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:57 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for T: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:57 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ATO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:57 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ADSK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ADP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AZO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AVB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AVY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AXON: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BKR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:28:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BALL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BAC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BAX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BRK-B: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BBY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TECH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BIIB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:02 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BLK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:02 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:02 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:03 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:03 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BKNG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:03 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BSX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BMY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for AVGO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BRO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:05 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BF-B: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:05 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:05 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BXP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:05 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CHRW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:06 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CDNS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:06 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CPT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:07 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CPB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:07 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for COF: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:07 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CAH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:07 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KMX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:08 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CCL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:08 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CARR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:08 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CAT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:09 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CBOE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:09 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CBRE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:09 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CDW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:09 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for COR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:09 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CNC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:10 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CNP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:10 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CF: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:10 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SCHW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:11 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CVX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:11 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CMG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:11 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:12 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CHD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:12 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:12 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CINF: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:13 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CTAS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:13 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CSCO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:13 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for C: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:13 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CFG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CLX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CME: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CMS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:15 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:15 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CTSH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:16 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:16 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CMCSA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:16 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CAG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:17 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for COP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:17 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ED: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for STZ: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CEG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for COO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CPRT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GLW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CTVA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CSGP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for COST: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CTRA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:20 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CCI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:20 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CSX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:21 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CMI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:21 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CVS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:21 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DHR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:22 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DRI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:22 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DVA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:22 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DECK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:23 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:23 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DELL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:23 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DAL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:23 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DVN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:23 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DXCM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:24 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FANG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:24 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DLR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:24 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:24 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DLTR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:24 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for D: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:25 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DPZ: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:25 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DOV: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:25 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DOW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:26 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DHI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:26 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DTE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:26 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DUK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:27 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:27 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EMN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:28 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ETN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:28 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EBAY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:28 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ECL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:28 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EIX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:29 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:29 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:29 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ELV: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:30 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EMR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:30 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ETR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:30 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EOG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:31 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EQT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:31 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EFX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:31 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EQIX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:32 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EQR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:32 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ERIE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:32 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ESS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:32 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:33 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:33 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EVRG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:33 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ES: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:34 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EXC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:34 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EXE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:34 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EXPE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:35 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EXPD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:35 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for EXR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:35 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for XOM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:35 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FFIV: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:35 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FDS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:36 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FICO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:36 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FAST: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:37 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FRT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:37 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FDX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:37 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FIS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:37 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FITB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:38 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:38 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:38 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for F: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FTNT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FTV: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FOXA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FOX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for BEN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:40 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for FCX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:40 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GRMN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:40 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for IT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GEHC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GEV: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GEN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GNRC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:42 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:42 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GIS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:42 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:43 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GPC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:43 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GILD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:43 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GPN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:43 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:44 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:44 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HAL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:44 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HIG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HAS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HCA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DOC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HSIC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HSY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HPE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HLT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HOLX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HON: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HRL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HST: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HWM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HPQ: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HUBB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HUM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HBAN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for HII: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for IBM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for IEX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for IDXX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ITW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for INCY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for IR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for INTC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ICE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for IFF: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for IP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for IPG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for INTU: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ISRG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for IVZ: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for INVH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for IRM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for JBHT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for JBL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for JKHY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for J: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for JNJ: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:57 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for JCI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:57 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for JPM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:57 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for K: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KVUE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KDP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KEY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KMB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KIM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KMI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KKR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:29:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KLAC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KHC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for KR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LHX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LRCX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LVS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LDOS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:02 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LEN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:02 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LII: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:02 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LLY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:03 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LIN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:03 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LKQ: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:03 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LMT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for L: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LOW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LULU: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:04 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LYB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:05 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MTB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:05 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MPC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:05 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MKTX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:05 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MAR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:06 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MMC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:06 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MLM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:06 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MAS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:06 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:07 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MTCH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:07 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MKC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:07 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MCD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:08 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MCK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:08 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MDT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:09 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MRK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:09 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for META: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:09 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MET: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:10 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MGM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:10 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MCHP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:10 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MU: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:10 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MSFT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:11 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MAA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:11 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MHK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:11 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MOH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:11 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TAP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:12 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MDLZ: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:12 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MPWR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:12 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MNST: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:12 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MCO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:13 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:13 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MOS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MSI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for MSCI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NDAQ: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NTAP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:14 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NFLX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:15 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NEM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:15 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NWSA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:15 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NWS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:15 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NEE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:16 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NKE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:16 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:17 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NDSN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:17 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NSC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:17 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NTRS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NOC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NRG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:18 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NUE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NVDA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NVR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for NXPI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:19 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ORLY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:20 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for OXY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:20 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ODFL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:20 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for OMC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:21 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for OKE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:21 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ORCL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:21 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for OTIS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:21 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PCAR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:22 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PKG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:22 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PANW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:22 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PARA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:22 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:23 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PAYX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:23 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PAYC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:23 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PNR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:24 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PEP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:24 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PFE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:24 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PCG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:25 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:25 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PSX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:25 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PNW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:26 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PNC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:26 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for POOL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:26 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PPG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:27 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PPL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:27 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PFG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:27 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:28 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PGR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:28 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PLD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:28 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PRU: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:29 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PEG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:29 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PTC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:29 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PSA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:30 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PHM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:30 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for PWR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:30 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for QCOM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:30 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DGX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:30 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for RL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:31 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for RJF: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:31 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for RTX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:32 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for O: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:32 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for REG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:32 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for REGN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:33 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for RF: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:33 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for RSG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:33 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for RMD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:33 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for RVTY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:34 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ROK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:34 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ROL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:34 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ROP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:35 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ROST: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:35 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for RCL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:35 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SPGI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:35 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for CRM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:36 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SBAC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:36 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SLB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:36 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for STX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:36 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SRE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:37 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SHW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:37 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SPG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:37 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SWKS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:38 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SJM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:38 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:38 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SNA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for LUV: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SWK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:39 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SBUX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:40 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for STT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:40 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for STLD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:40 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for STE: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SYK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SMCI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SYF: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SNPS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:41 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for SYY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:42 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TMUS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:42 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TROW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:42 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TTWO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:42 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TPR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:42 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TRGP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:43 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TGT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:43 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TEL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:43 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TER: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:44 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TSLA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:44 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TXN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:44 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TPL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TXT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TMO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:45 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TJX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TKO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TTD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TSCO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:46 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TDG: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TRV: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TRMB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:47 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TFC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TYL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for TSN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:48 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for USB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for UDR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ULTA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:49 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for UNP: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for UAL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for UPS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for URI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:50 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for UNH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for UHS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VLO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VTR: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:51 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VLTO: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VRSN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VRSK: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VZ: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:52 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VRTX: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VTRS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VICI: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for V: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:53 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VST: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for VMC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WRB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:54 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for GWW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WAB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WBA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:55 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WMT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for DIS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WBD: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:56 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WAT: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:57 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WEC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:57 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WFC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WELL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WST: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:58 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WDC: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WY: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WSM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:30:59 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WMB: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:31:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WTW: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:31:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for WYNN: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:31:00 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for XEL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:31:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for XYL: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:31:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for YUM: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:31:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ZBRA: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:31:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ZBH: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:31:01 | ERROR    | code_sample.trading_strategy.datapull:check_corporate_action:137 - Error checking actions for ZTS: Cannot localize tz-aware Timestamp, use tz_convert for conversions
+2025-08-04 20:31:01 | INFO     | code_sample.trading_strategy.datapull:check_corporate_action:138 - 0 tickers with corporate actions found.
+2025-08-04 20:31:01 | INFO     | code_sample.trading_strategy.datapull:pull_data:70 - Downloading data from 2025-08-02 to latest...
+2025-08-04 20:31:01 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 1: MMM to ADP
+2025-08-04 20:31:02 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 2: AZO to CVX
+2025-08-04 20:31:03 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 3: CMG to DLTR
+2025-08-04 20:31:04 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 4: D to F
+2025-08-04 20:31:05 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 5: FTNT to INTC
+2025-08-04 20:31:05 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 6: ICE to MAR
+2025-08-04 20:31:06 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 7: MMC to ORLY
+2025-08-04 20:31:07 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 8: OXY to ROK
+2025-08-04 20:31:08 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 9: ROL to TDG
+2025-08-04 20:31:08 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 10: TRV to YUM
+2025-08-04 20:31:09 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 11: ZBRA to ZTS
+2025-08-04 20:31:09 | INFO     | code_sample.trading_strategy.datapull:pull_data:107 - Downloaded 1 rows and 1007 columns of data.
+2025-08-04 20:31:09 | INFO     | code_sample.trading_strategy.datapull:update_data:201 - Appended 1 new rows to historical dataset.
+2025-08-04 20:31:10 | INFO     | code_sample.trading_strategy.datapull:update_data:204 - Update completed. Data saved to code_sample/trading_strategy/sp500_data.feather and code_sample/trading_strategy/sp500_latest.csv.
+2025-08-04 20:31:10 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:42 - Data refresh complete.
+2025-08-04 20:31:10 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:46 - Running strategies for tickers: ['AAPL', 'MSFT']
+2025-08-04 20:31:10 | INFO     | code_sample.trading_strategy.strategies:__init__:19 - Initialized Strategies class with data containing 1404 rows.
+2025-08-04 20:31:10 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:159 - Running 'rf_classifier' strategy for 2 tickers: ['AAPL', 'MSFT']
+2025-08-04 20:31:10 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:161 - Passing these extra keyword arguments to strategy 'rf_classifier': {'test_size': 0.2, 'grid_search': True, 'n_splits': 5}
+2025-08-04 20:31:10 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [AAPL] Loaded and filtered to last 5 years (2020-08-04 to 2025-08-04), 1256 rows.
+2025-08-04 20:31:10 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [AAPL] Train size: 988, Test size: 248
+2025-08-04 20:31:10 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [AAPL] Starting GridSearchCV with time series split...
+2025-08-04 20:31:22 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [AAPL] Best random forest classifier params: {'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 48.29%
+2025-08-04 20:31:22 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [AAPL] Out-of-sample backtest accuracy: 46.77%
+2025-08-04 20:31:22 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [AAPL] Prediction for next business day (after 2025-08-04): DOWN
+2025-08-04 20:31:22 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [MSFT] Loaded and filtered to last 5 years (2020-08-04 to 2025-08-04), 1256 rows.
+2025-08-04 20:31:22 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [MSFT] Train size: 988, Test size: 248
+2025-08-04 20:31:22 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [MSFT] Starting GridSearchCV with time series split...
+2025-08-04 20:31:35 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [MSFT] Best random forest classifier params: {'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 200}, CV mean accuracy: 50.37%
+2025-08-04 20:31:35 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [MSFT] Out-of-sample backtest accuracy: 42.34%
+2025-08-04 20:31:35 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [MSFT] Prediction for next business day (after 2025-08-04): DOWN
+2025-08-04 20:31:35 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:184 - Completed strategies for all requested tickers.
+2025-08-04 20:31:35 | ERROR    | code_sample.main:entrance:28 - Unknown error
+Traceback (most recent call last):
+
+  File "C:\Users\rjyph\code_sample\main.py", line 4, in <module>
+    entrance()
+    └ <function entrance at 0x0000022F130BCE00>
+
+> File "C:\Users\rjyph\code_sample\code_sample\main.py", line 23, in entrance
+    samplecmd.app(prog_name="main").main(sys.argv[1:])
+    │         │                          │   └ ['main.py', 'trade-rfclassifier', '--tickers', 'AAPL, MSFT']
+    │         │                          └ <module 'sys' (built-in)>
+    │         └ <typer.main.Typer object at 0x0000022F157F1890>
+    └ <module 'code_sample.samplecmd' from 'C:\\Users\\rjyph\\code_sample\\code_sample\\samplecmd\\__init__.py'>
+
+  File "C:\Users\rjyph\AppData\Local\pypoetry\Cache\virtualenvs\code-sample-Hoo618Jy-py3.11\Lib\site-packages\typer\main.py", line 341, in __call__
+    raise e
+  File "C:\Users\rjyph\AppData\Local\pypoetry\Cache\virtualenvs\code-sample-Hoo618Jy-py3.11\Lib\site-packages\typer\main.py", line 324, in __call__
+    return get_command(self)(*args, **kwargs)
+           │           │      │       └ {'prog_name': 'main'}
+           │           │      └ ()
+           │           └ <typer.main.Typer object at 0x0000022F157F1890>
+           └ <function get_command at 0x0000022F15DF7240>
+  File "C:\Users\rjyph\AppData\Local\pypoetry\Cache\virtualenvs\code-sample-Hoo618Jy-py3.11\Lib\site-packages\click\core.py", line 1442, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {'prog_name': 'main'}
+           │    │     └ ()
+           │    └ <function TyperGroup.main at 0x0000022F15DE3B00>
+           └ <TyperGroup >
+  File "C:\Users\rjyph\AppData\Local\pypoetry\Cache\virtualenvs\code-sample-Hoo618Jy-py3.11\Lib\site-packages\typer\core.py", line 757, in main
+    return _main(
+           └ <function _main at 0x0000022F15DE2C00>
+  File "C:\Users\rjyph\AppData\Local\pypoetry\Cache\virtualenvs\code-sample-Hoo618Jy-py3.11\Lib\site-packages\typer\core.py", line 195, in _main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x0000022F4905A850>
+         │    └ <function Group.invoke at 0x0000022F1586FCE0>
+         └ <TyperGroup >
+  File "C:\Users\rjyph\AppData\Local\pypoetry\Cache\virtualenvs\code-sample-Hoo618Jy-py3.11\Lib\site-packages\click\core.py", line 1830, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+           │               │       │       │      └ <click.core.Context object at 0x0000022F47BE0A10>
+           │               │       │       └ <function Command.invoke at 0x0000022F1586EAC0>
+           │               │       └ <TyperCommand trade-rfclassifier>
+           │               └ <click.core.Context object at 0x0000022F47BE0A10>
+           └ <function Group.invoke.<locals>._process_result at 0x0000022F4907EDE0>
+  File "C:\Users\rjyph\AppData\Local\pypoetry\Cache\virtualenvs\code-sample-Hoo618Jy-py3.11\Lib\site-packages\click\core.py", line 1226, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'tickers': 'AAPL, MSFT', 'feather_file': 'code_sample/trading_strategy/sp500_data.feather', 'csv_file': 'code_sample/trading...
+           │   │      │    │           └ <click.core.Context object at 0x0000022F47BE0A10>
+           │   │      │    └ <function trade_rfclassifier at 0x0000022F4907ECA0>
+           │   │      └ <TyperCommand trade-rfclassifier>
+           │   └ <function Context.invoke at 0x0000022F1586DD00>
+           └ <click.core.Context object at 0x0000022F47BE0A10>
+  File "C:\Users\rjyph\AppData\Local\pypoetry\Cache\virtualenvs\code-sample-Hoo618Jy-py3.11\Lib\site-packages\click\core.py", line 794, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'tickers': 'AAPL, MSFT', 'feather_file': 'code_sample/trading_strategy/sp500_data.feather', 'csv_file': 'code_sample/trading...
+           │         └ ()
+           └ <function trade_rfclassifier at 0x0000022F4907ECA0>
+  File "C:\Users\rjyph\AppData\Local\pypoetry\Cache\virtualenvs\code-sample-Hoo618Jy-py3.11\Lib\site-packages\typer\main.py", line 699, in wrapper
+    return callback(**use_params)
+           │          └ {'tickers': 'AAPL, MSFT', 'feather_file': 'code_sample/trading_strategy/sp500_data.feather', 'csv_file': 'code_sample/trading...
+           └ <function trade_rfclassifier at 0x0000022F4907EA20>
+
+  File "C:\Users\rjyph\code_sample\code_sample\samplecmd\root.py", line 57, in trade_rfclassifier
+    typer.echo("\n=== Successful Backtests ===")
+    │     └ <function echo at 0x0000022F15834EA0>
+    └ <module 'typer' from 'C:\\Users\\rjyph\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\code-sample-Hoo618Jy-py3.11\\Lib\\site-...
+
+  File "C:\Users\rjyph\AppData\Local\pypoetry\Cache\virtualenvs\code-sample-Hoo618Jy-py3.11\Lib\site-packages\click\utils.py", line 322, in echo
+    file.flush()
+    │    └ <method 'flush' of '_io.TextIOWrapper' objects>
+    └ <_io.TextIOWrapper name='<stdout>' mode='w' encoding='cp1252'>
+
+OSError: [Errno 22] Invalid argument
+2025-08-04 20:32:36 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-04 20:32:45 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-04 20:32:55 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:36 - Starting data refresh...
+2025-08-04 20:32:55 | INFO     | code_sample.trading_strategy.datapull:_get_sp500_tickers:39 - Fetching S&P 500 ticker list...
+2025-08-04 20:32:56 | INFO     | code_sample.trading_strategy.datapull:__init__:33 - Initialized DataPull for 503 tickers.
+2025-08-04 20:32:56 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:52 - Loading existing data from code_sample/trading_strategy/sp500_data.feather...
+2025-08-04 20:32:56 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:56 - Latest date in historical data: 2025-08-04
+2025-08-04 20:32:56 | INFO     | code_sample.trading_strategy.datapull:update_data:189 - Data is already up to date. No new data to pull.
+2025-08-04 20:32:56 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:42 - Data refresh complete.
+2025-08-04 20:32:56 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:46 - Running strategies for tickers: ['AAPL', 'MSFT']
+2025-08-04 20:32:56 | INFO     | code_sample.trading_strategy.strategies:__init__:19 - Initialized Strategies class with data containing 1404 rows.
+2025-08-04 20:32:56 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:159 - Running 'rf_classifier' strategy for 2 tickers: ['AAPL', 'MSFT']
+2025-08-04 20:32:56 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:161 - Passing these extra keyword arguments to strategy 'rf_classifier': {'test_size': 0.2, 'grid_search': True, 'n_splits': 5}
+2025-08-04 20:32:56 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [AAPL] Loaded and filtered to last 5 years (2020-08-04 to 2025-08-04), 1256 rows.
+2025-08-04 20:32:56 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [AAPL] Train size: 988, Test size: 248
+2025-08-04 20:32:56 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [AAPL] Starting GridSearchCV with time series split...
+2025-08-04 20:33:08 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [AAPL] Best random forest classifier params: {'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}, CV mean accuracy: 48.29%
+2025-08-04 20:33:08 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [AAPL] Out-of-sample backtest accuracy: 46.77%
+2025-08-04 20:33:08 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [AAPL] Prediction for next business day (after 2025-08-04): DOWN
+2025-08-04 20:33:08 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [MSFT] Loaded and filtered to last 5 years (2020-08-04 to 2025-08-04), 1256 rows.
+2025-08-04 20:33:08 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [MSFT] Train size: 988, Test size: 248
+2025-08-04 20:33:08 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:107 - [MSFT] Starting GridSearchCV with time series split...
+2025-08-04 20:33:21 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:111 - [MSFT] Best random forest classifier params: {'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 200}, CV mean accuracy: 50.37%
+2025-08-04 20:33:21 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [MSFT] Out-of-sample backtest accuracy: 42.34%
+2025-08-04 20:33:22 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [MSFT] Prediction for next business day (after 2025-08-04): DOWN
+2025-08-04 20:33:22 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:184 - Completed strategies for all requested tickers.
+2025-08-04 20:49:04 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-04 20:49:42 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-04 20:50:39 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-04 20:50:48 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-04 20:51:40 | ERROR    | code_sample.main:entrance:26 - Command error, try --help
+2025-08-04 20:51:48 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:36 - Starting data refresh...
+2025-08-04 20:51:48 | INFO     | code_sample.trading_strategy.datapull:_get_sp500_tickers:39 - Fetching S&P 500 ticker list...
+2025-08-04 20:51:48 | INFO     | code_sample.trading_strategy.datapull:__init__:33 - Initialized DataPull for 503 tickers.
+2025-08-04 20:51:48 | INFO     | code_sample.trading_strategy.datapull:load_historical_data:61 - No existing data file found.
+2025-08-04 20:51:48 | INFO     | code_sample.trading_strategy.datapull:update_data:179 - No historical data, pulling all from 2020-01-01...
+2025-08-04 20:51:48 | INFO     | code_sample.trading_strategy.datapull:pull_data:70 - Downloading data from 2020-01-01 to latest...
+2025-08-04 20:51:48 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 1: MMM to ADP
+2025-08-04 20:51:51 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 2: AZO to CVX
+2025-08-04 20:51:52 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 3: CMG to DLTR
+2025-08-04 20:51:54 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 4: D to F
+2025-08-04 20:51:55 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 5: FTNT to INTC
+2025-08-04 20:51:56 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 6: ICE to MAR
+2025-08-04 20:51:57 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 7: MMC to ORLY
+2025-08-04 20:51:59 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 8: OXY to ROK
+2025-08-04 20:52:00 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 9: ROL to TDG
+2025-08-04 20:52:01 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 10: TRV to YUM
+2025-08-04 20:52:03 | INFO     | code_sample.trading_strategy.datapull:pull_data:75 -   Downloading batch 11: ZBRA to ZTS
+2025-08-04 20:52:03 | INFO     | code_sample.trading_strategy.datapull:pull_data:107 - Downloaded 1404 rows and 1007 columns of data.
+2025-08-04 20:52:04 | INFO     | code_sample.trading_strategy.datapull:update_data:183 - Saved full dataset to sp_hist.feather and latest pull to sp.csv.
+2025-08-04 20:52:04 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:42 - Data refresh complete.
+2025-08-04 20:52:04 | INFO     | code_sample.samplecmd.root:trade_rfclassifier:46 - Running strategies for tickers: ['AAPL', 'MSFT']
+2025-08-04 20:52:04 | INFO     | code_sample.trading_strategy.strategies:__init__:19 - Initialized Strategies class with data containing 1404 rows.
+2025-08-04 20:52:04 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:159 - Running 'rf_classifier' strategy for 2 tickers: ['AAPL', 'MSFT']
+2025-08-04 20:52:04 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:161 - Passing these extra keyword arguments to strategy 'rf_classifier': {'test_size': 0.15, 'grid_search': False, 'n_splits': 5}
+2025-08-04 20:52:04 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [AAPL] Loaded and filtered to last 5 years (2020-08-04 to 2025-08-04), 1256 rows.
+2025-08-04 20:52:04 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [AAPL] Train size: 1050, Test size: 186
+2025-08-04 20:52:04 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:113 - [AAPL] Training without grid search...
+2025-08-04 20:52:04 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [AAPL] Out-of-sample backtest accuracy: 50.54%
+2025-08-04 20:52:04 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [AAPL] Prediction for next business day (after 2025-08-04): DOWN
+2025-08-04 20:52:04 | INFO     | code_sample.trading_strategy.strategies:feature_engineering_rf:44 - [MSFT] Loaded and filtered to last 5 years (2020-08-04 to 2025-08-04), 1256 rows.
+2025-08-04 20:52:05 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:88 - [MSFT] Train size: 1050, Test size: 186
+2025-08-04 20:52:05 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:113 - [MSFT] Training without grid search...
+2025-08-04 20:52:05 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:120 - [MSFT] Out-of-sample backtest accuracy: 40.32%
+2025-08-04 20:52:05 | INFO     | code_sample.trading_strategy.strategies:rf_classifier:132 - [MSFT] Prediction for next business day (after 2025-08-04): DOWN
+2025-08-04 20:52:05 | INFO     | code_sample.trading_strategy.strategies:trade_multiple:184 - Completed strategies for all requested tickers.

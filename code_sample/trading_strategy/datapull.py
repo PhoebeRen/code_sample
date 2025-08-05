@@ -4,7 +4,7 @@ import pandas as pd
 import yfinance as yf
 
 
-logger.add("datapull.log", rotation="1 week", retention="4 weeks")
+logger.add("code_sample/trading_strategy/datapull.log", rotation="1 week", retention="4 weeks")
 
 class DataPull:
     """
@@ -124,7 +124,12 @@ class DataPull:
                 yf_ticker = yf.Ticker(ticker)
                 actions = yf_ticker.actions
                 if not actions.empty:
-                    actions = actions.loc[actions.index > pd.to_datetime(last_date)]
+                    if actions.index.tz is not None:
+                        # Convert last_date to same timezone as actions index
+                        last_date = pd.Timestamp(last_date).tz_convert(actions.index.tz)
+                    else:
+                        last_date = pd.Timestamp(last_date)
+                    actions = actions.loc[actions.index > last_date]
                     if (actions['Dividends'] > 0).any() or (actions['Stock Splits'] > 0).any():
                         logger.warning(f"Corporate action found for {ticker} since {last_date.date()}.")
                         tickers_to_refresh.append(ticker)
@@ -200,7 +205,7 @@ class DataPull:
             return hist
 
 # --- USAGE EXAMPLE ---
-if __name__ == "__main__":
-    data_collection = DataPull('sp500_data.feather', 'sp500_latest.csv')
-    df_sp500 = data_collection.update_data()
+# if __name__ == "__main__":
+#     data_collection = DataPull('sp500_data.feather', 'sp500_latest.csv')
+#     df_sp500 = data_collection.update_data()
 

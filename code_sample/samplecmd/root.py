@@ -26,7 +26,7 @@ def trade_rfclassifier(
     tickers: str = typer.Option(..., help="Comma-separated tickers to run strategy on."),
     feather_file: str = typer.Option("code_sample/trading_strategy/sp500_data.feather", help="Feather file for historical data."),
     csv_file: str = typer.Option("code_sample/trading_strategy/sp500_latest.csv", help="CSV file for latest data."),
-    test_size: float = typer.Option(0.2, help="Fraction of data for backtest test set."),
+    test_size: float = typer.Option(0.1, help="Fraction of data for backtest test set."),
     grid_search: bool = typer.Option(True, help="Use grid search for hyperparameter tuning."),
     n_splits: int = typer.Option(5, help="Number of splits for time series cross-validation.")
 ):
